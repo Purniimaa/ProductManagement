@@ -1,0 +1,35 @@
+﻿@using FirstMVC.DTOs
+@model Userdto
+
+
+<div>@ViewBag.SuccessMessage</div>
+<div>@ViewBag.ErrorMessage</div>
+
+<div class="container d-flex flex-column justify-content-center align-items-center" style="min-height: 100vh;" >
+
+    <form style="width: 100%; max-width: 400px;" asp-action="LoginUser" method="post">
+        <div class="card p-4 shadow">
+
+            <h3 class="text-center mb-4">Login</h3>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" name ="email" asp-for ="Email"placeholder="Enter email" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" name="password" asp-for="Password" placeholder="Enter password" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+
+        </div>
+    </form>
+
+    <p class="mt-3">
+        New User? <a asp-action="Register">Register here....</a>
+       @*  New User? <a href="/Auth/Register">Register here....</a> *@
+    </p>
+
+</div>

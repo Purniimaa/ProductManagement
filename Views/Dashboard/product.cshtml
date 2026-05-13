@@ -1,0 +1,89 @@
+﻿@using FirstMVC.DTOs
+@model Productdto
+
+
+
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <div class="card shadow p-4">
+
+                <h3 class="text-center mb-4">
+                    Add Product
+                </h3>
+
+                <form class="container mt-4" asp-action="CreateProduct">
+
+                    <!-- Product Name -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Product Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               name="productName"
+                               asp-for="ProductName"
+                               placeholder="Enter product name">
+
+                    </div>
+
+                    <!-- Description -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Description
+                        </label>
+
+                        <textarea class="form-control" name="description" asp-for="Description"
+                                  rows="3"
+                                  placeholder="Enter description"></textarea>
+
+                    </div>
+
+                    <!-- Price -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Price
+                        </label>
+
+                        <input type="number"
+                               class="form-control" name="price" asp-for="Price"
+                               placeholder="Enter price">
+
+                    </div>
+
+                    <!-- Color -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Color
+                        </label>
+
+                        <input type="text"
+                               class="form-control" name="color" asp-for="Color"
+                               placeholder="Enter color">
+
+                    </div>
+
+                    <!-- Button -->
+                    <button type="submit"
+                            class="btn btn-success w-100">
+                        Save Product
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
